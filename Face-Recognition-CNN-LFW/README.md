@@ -69,7 +69,7 @@ Face-Recognition-CNN-LFW/
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/haardik06/AIML-Internship-Projects.git
+   git clone https://github.com/AnimeshSingh913/AIML-Internship-Projects.git
    cd AIML-Internship-Projects/Face-Recognition-CNN-LFW
    ```
 
@@ -122,10 +122,10 @@ Face-Recognition-CNN-LFW/
 
 ## 👨‍💻 Author
 
-**Hardik Verma**  
+**Animesh Singh Rathore**  
 B.Tech Computer Science and Engineering (Artificial Intelligence & Machine Learning)  
 VIT Bhopal University  
 
-GitHub: [haardik06](https://github.com/haardik06)  
-LinkedIn: [Hardik Verma](https://www.linkedin.com/in/hardik-verma-aa6ab3276)
+GitHub: [AnimeshSingh913](https://github.com/AnimeshSingh913)  
+LinkedIn: [Animesh Singh Rathore](https://www.linkedin.com/in/animesh-singh-rathore)
 

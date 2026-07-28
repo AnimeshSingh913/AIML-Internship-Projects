@@ -70,7 +70,7 @@ Lunar-Lander-Stable-Baselines3
 ## 🚀 Installation
 
 ```bash
-git clone https://github.com/haardik06/Lunar-Lander-Stable-Baselines3.git
+git clone https://github.com/AnimeshSingh913/Lunar-Lander-Stable-Baselines3.git
 
 cd Lunar-Lander-Stable-Baselines3
 
@@ -160,11 +160,11 @@ PPO is a policy-gradient reinforcement learning algorithm that improves the poli
 
 ## 👨‍💻 Author
 
-**Hardik Verma**
+**Animesh Singh Rathore**
 
-GitHub: https://github.com/haardik06
+GitHub: https://github.com/AnimeshSingh913
 
-LinkedIn: https://www.linkedin.com/in/hardik-verma-aa6ab3276
+LinkedIn: https://www.linkedin.com/in/animesh-singh-rathore
 
 ---
 

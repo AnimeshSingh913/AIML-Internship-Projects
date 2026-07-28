@@ -98,7 +98,7 @@ Collaborative filtering recommendation engine built using Singular Value Decompo
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/haardik06/AIML-Internship-Projects.git
+   git clone https://github.com/AnimeshSingh913/AIML-Internship-Projects.git
    cd AIML-Internship-Projects
    ```
 
@@ -119,16 +119,16 @@ Collaborative filtering recommendation engine built using Singular Value Decompo
 
 ## 👨‍💻 Author Information
 
-**Hardik Verma**  
+**Animesh Singh Rathore**  
 🎓 B.Tech Computer Science and Engineering (Artificial Intelligence & Machine Learning)  
 🏫 **VIT Bhopal University**  
-📌 **Registration No**: 23BAI10915  
-📌 **Application No**: IN26009808  
+📌 **Registration No**: 23BAI11026  
+📌 **Application No**: IN26012607  
 📌 **Batch**: MPOnline AI/ML Internship Batch 2(B)  
 
-- 🔗 **GitHub**: [github.com/haardik06](https://github.com/haardik06)
-- 💼 **LinkedIn**: [linkedin.com/in/hardik-verma-aa6ab3276](https://www.linkedin.com/in/hardik-verma-aa6ab3276)
-- 📧 **Email**: vhardik536@gmail.com
+- 🔗 **GitHub**: [github.com/AnimeshSingh913](https://github.com/AnimeshSingh913)
+- 💼 **LinkedIn**: [linkedin.com/in/animesh-singh-rathore](https://www.linkedin.com/in/animesh-singh-rathore)
+- 📧 **Email**: animesh84455@gmail.com
 
 ---
 

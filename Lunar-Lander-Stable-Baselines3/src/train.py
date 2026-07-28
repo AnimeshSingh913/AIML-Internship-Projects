@@ -2,7 +2,7 @@
 =====================================================
 Lunar Lander using Stable-Baselines3 (PPO)
 
-Author : Hardik Verma
+Author : Animesh Singh Rathore
 Environment : LunarLander-v3
 Algorithm : PPO
 

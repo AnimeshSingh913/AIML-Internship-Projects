@@ -174,12 +174,12 @@ This project demonstrates practical knowledge of:
 
 ## Author
 
-**Hardik Verma**
+**Animesh Singh Rathore**
 
 B.Tech Computer Science Engineering (Artificial Intelligence & Machine Learning)
 
 VIT Bhopal University
 
-GitHub: https://github.com/haardik06
+GitHub: https://github.com/AnimeshSingh913
 
-LinkedIn: https://www.linkedin.com/in/hardik-verma-aa6ab3276
+LinkedIn: https://www.linkedin.com/in/animesh-singh-rathore

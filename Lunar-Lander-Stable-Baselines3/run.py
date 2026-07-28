@@ -2,7 +2,7 @@
 =====================================================
 Lunar Lander using Stable-Baselines3 (PPO)
 
-Author : Hardik Verma
+Author : Animesh Singh Rathore
 
 Main entry point for the project.
 =====================================================

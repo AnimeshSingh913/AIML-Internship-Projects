@@ -2,7 +2,7 @@
 =====================================================
 Lunar Lander using Stable-Baselines3 (PPO)
 
-Author : Hardik Verma
+Author : Animesh Singh Rathore
 
 Loads the trained model, evaluates multiple episodes,
 records every episode, and keeps only the best video.

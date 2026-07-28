@@ -3,7 +3,7 @@
 Utility Functions
 
 Project : Lunar Lander using Stable-Baselines3
-Author  : Hardik Verma
+Author  : Animesh Singh Rathore
 
 This file contains helper functions used
 throughout the project.

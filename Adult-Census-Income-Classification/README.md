@@ -2,13 +2,13 @@
 
 ## Project Information
 
-- **Name:** Hardik Verma
+- **Name:** Animesh Singh Rathore
 - **College:** VIT Bhopal University
-- **Registration Number:** 23BAI10915
-- **Application Number:** IN26009808
+- **Registration Number:** 23BAI11026
+- **Application Number:** IN26012607
 - **Batch Number:** 2(B)
 - **Internship Programme:** MPOnline - AI/ML Internship Batch 2(B) - Nishant Shrivastava (6:00 PM–8:00 PM, Mon–Fri)
-- **Email ID:** vhardik536@gmail.com
+- **Email ID:** animesh84455@gmail.com
 
 ---
 
@@ -132,19 +132,19 @@ The project compares multiple Machine Learning algorithms and evaluates their pe
 
 ## Author
 
-**Hardik Verma**
+**Animesh Singh Rathore**
 
 **College:** VIT Bhopal University
 
-**Registration Number:** 23BAI10915
+**Registration Number:** 23BAI11026
 
-**Application Number:** IN26009808
+**Application Number:** IN26012607
 
 **Batch Number:** 2(B)
 
 **Internship Programme:** MPOnline - AI/ML Internship Batch 2(B) - Nishant Shrivastava (6:00 PM–8:00 PM, Mon–Fri)
 
-**Email:** vhardik536@gmail.com
+**Email:** animesh84455@gmail.com
 
 ---
 

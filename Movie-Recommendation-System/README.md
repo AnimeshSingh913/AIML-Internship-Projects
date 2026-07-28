@@ -240,7 +240,7 @@ This project helped in understanding:
 
 ## Author
 
-**Hardik Verma**
+**Animesh Singh Rathore**
 
 Bachelor of Technology (B.Tech)  
 Computer Science and Engineering (Artificial Intelligence & Machine Learning)  

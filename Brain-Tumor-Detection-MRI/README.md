@@ -124,7 +124,7 @@ The CNN model successfully classified brain MRI images into four categories with
 
 ## Author
 
-Hardik Verma
+Animesh Singh Rathore
 
 B.Tech Computer Science and Engineering (AI & ML)
 

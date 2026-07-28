@@ -75,7 +75,7 @@ https://www.kaggle.com/datasets/manishkr1754/cardekho-used-car-data
 Clone the repository:
 
 ```bash
-git clone https://github.com/haardik06/Car-Price-Predictor.git
+git clone https://github.com/AnimeshSingh913/Car-Price-Predictor.git
 ```
 
 Move to the project directory:
@@ -136,13 +136,13 @@ The trained model provides reliable price predictions by learning patterns from 
 
 ## Author
 
-**Hardik Verma**
+**Animesh Singh Rathore**
 
 B.Tech Computer Science and Engineering (Artificial Intelligence & Machine Learning)
 
 VIT Bhopal University
 
-GitHub: https://github.com/haardik06
+GitHub: https://github.com/AnimeshSingh913
 
 ## License
 
