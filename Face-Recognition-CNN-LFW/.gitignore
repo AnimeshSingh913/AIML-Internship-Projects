@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Cache
+*.log
+
+# Kaggle Cache
+kagglehub-cache/
+
+# TensorFlow
+*.h5
+
+# Temporary
+temp/

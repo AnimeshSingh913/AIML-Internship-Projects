@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# TensorFlow Models
+*.h5
+*.keras
+
+# Virtual Environment
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Large Dataset
+Training/
+Testing/
+archive (7)/
+*.zip
+
+# Google Colab
+sample_data/

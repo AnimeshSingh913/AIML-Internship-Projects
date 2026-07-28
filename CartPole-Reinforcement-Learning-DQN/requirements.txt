@@ -1,0 +1,7 @@
+torch
+gymnasium[classic-control]
+numpy
+matplotlib
+moviepy
+imageio
+imageio-ffmpeg

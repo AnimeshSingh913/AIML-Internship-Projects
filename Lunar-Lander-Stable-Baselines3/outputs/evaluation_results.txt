@@ -1,0 +1,25 @@
+Lunar Lander Evaluation
+
+Algorithm:
+PPO (Proximal Policy Optimization)
+
+Environment:
+LunarLander-v3
+
+Evaluation Episodes:
+10
+
+Average Reward:
+135.48
+
+Reward Standard Deviation:
+72.13
+
+Framework:
+Stable-Baselines3
+
+Backend:
+PyTorch
+
+Status:
+Training Completed Successfully
